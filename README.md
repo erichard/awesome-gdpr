@@ -21,6 +21,7 @@
   * Cookies Management
     * [Cookie Consent](https://www.osano.com/cookieconsent) - The most popular solution to the EU cookie law 
     * [Tarteaucitron.js](https://github.com/AmauriC/tarteaucitron.js) - Another EU cookie law script that ask for consent for many third parties cookies.
+    * [Kit Légal Web](https://github.com/nassih38/kit-legal-web) - Free, dependency-free cookie consent banner where refusing is as easy as accepting (French CNIL rules), plus French legal notice and privacy policy generators.
     * [CookieBot](https://www.cookiebot.com/en/) - Commercial Product - Cookiebot helps make your use of cookies and online tracking GDPR and ePR compliant
   * Data Subject Rights Management (DSAR)
     * [GDPR Form](https://gdprform.io) - Commercial Product - Manage and fulfill requests for data access, portability, and erasure. Easy-to-configure web form for your customers & website visitors.
